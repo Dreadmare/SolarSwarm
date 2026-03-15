@@ -1,0 +1,16 @@
+# SolarSwarm ROI Analyzer — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core framework ────────────────────────────────────────────────────────────
+google-adk>=1.26.0          # Google Agent Development Kit (ADK)
+python-dotenv>=1.0.0        # Loads GOOGLE_GENAI_API_KEY from .env
+
+# ── Data processing ───────────────────────────────────────────────────────────
+pandas>=2.0.0               # CSV parsing & aggregation (requires format="mixed")
+PyYAML>=6.0                 # config.yaml loading
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=7.0.0               # Test runner
+
+# ── Standard library (no install needed, listed for reference) ────────────────
+# argparse, asyncio, json, math, os, pathlib, sys, tempfile, textwrap

@@ -1,0 +1,43 @@
+  # SolarSwarm ROI Analyzer — Configuration
+# Edit these values to match your situation before running the pipeline.
+
+# -----------------------------------------------------------------------
+# Financial
+# -----------------------------------------------------------------------
+
+# Total cost of purchasing and installing the solar panel system (USD)
+installation_cost: 2000
+
+# Your electricity tariff — cost per kWh charged by your utility (USD)
+electricity_tariff: 0.1
+
+# -----------------------------------------------------------------------
+# Solar system specification
+# -----------------------------------------------------------------------
+
+# Size of the solar panel system in kilowatts (kW)
+# A typical residential system is 4–8 kW
+panel_system_size_kw: 4.5
+
+# Average peak sun hours per day at your location
+# Find yours at: https://globalsolaratlas.info
+# Examples: Phoenix AZ ~6.5, New York ~4.0, London ~2.8, Sydney ~5.0
+peak_sun_hours_per_day: 9.5
+
+# Annual panel efficiency degradation rate (decimal, not percent)
+# Most panels degrade ~0.5% per year — manufacturers guarantee ~80% at 25 yr
+degradation_rate: 0.005
+
+# -----------------------------------------------------------------------
+# Projection
+# -----------------------------------------------------------------------
+
+# How many years to project net gain (must be a positive integer)
+projection_years: 20
+
+# -----------------------------------------------------------------------
+# Output
+# -----------------------------------------------------------------------
+
+# Where to write the JSON report (relative to project root, or absolute)
+report_output_path: report.json
